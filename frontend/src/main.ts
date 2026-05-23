@@ -1,16 +1,16 @@
-import { createApp } from 'vue';
-import PrimeVue from 'primevue/config';
-import Aura from '@primeuix/themes/aura';
-import App from './App.vue';
+import { createApp as Silian_createApp } from 'vue';
+import Silian_PrimeVue from 'primevue/config';
+import Silian_Aura from '@primeuix/themes/aura';
+import Silian_App from './App.vue';
 import 'primeicons/primeicons.css'
 import './style.css'
-import { ToastService } from 'primevue';
+import { ToastService as Silian_ToastService } from 'primevue';
 
-const app = createApp(App);
-app.use(PrimeVue, {
+const Silian_app = Silian_createApp(Silian_App);
+Silian_app.use(Silian_PrimeVue, {
     theme: {
-        preset: Aura
+        preset: Silian_Aura
     }
 });
-app.use(ToastService)
-app.mount("#app")
+Silian_app.use(Silian_ToastService)
+Silian_app.mount("#app")

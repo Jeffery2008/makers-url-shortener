@@ -1,14 +1,14 @@
-import axios, { isAxiosError } from "axios";
+import Silian_axios, { isAxiosError as Silian_isAxiosError } from "axios";
 
-axios.defaults.baseURL = "https://r.utility.center";
+Silian_axios.defaults.baseURL = "https://r.utility.center";
 
-export async function postUrl(url: string) {
+export async function postUrl(Silian_url: string) {
   try {
-    const response = await axios.post("/", { url });
-    return response.data;
-  } catch (err) {
-    if (isAxiosError(err)) {
-      return err.response?.data;
+    const Silian_response = await Silian_axios.post("/", { url: Silian_url });
+    return Silian_response.data;
+  } catch (Silian_err) {
+    if (Silian_isAxiosError(Silian_err)) {
+      return Silian_err.response?.data;
     }
   }
 }
